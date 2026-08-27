@@ -75,7 +75,7 @@ The entire virtualized infrastructure is hosted on a low-power Mini PC running t
 
 You can view an interactive, real-time snapshot of the Proxmox host and system metrics here:
 
-🔗 **[View Live Grafana Dashboard Snapshot](https://snapshots.raintank.io/dashboard/snapshot/cpipR5nQdsvJ5Mu7nFo7fBwFq7he0EZZ)**
+🔗 **[View Live Grafana Dashboard Snapshot](https://snapshots.raintank.io/dashboard/snapshot/GLTEHaNLCUoQgi3AddXDbaM5iU0RKO58)**
 
 * **Prometheus:** Collects node-level metrics (`prometheus-pve-exporter`) and LXC telemetry.
 * **Loki:** Aggregates centralized logs across virtualized instances.
