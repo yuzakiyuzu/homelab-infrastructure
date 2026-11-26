@@ -45,10 +45,7 @@ The entire virtualized infrastructure is hosted on a low-power Mini PC running t
 * **Internal Routing:** Local domain queries (e.g., internal self-hosted services) resolved by Technitium DNS are routed to **Nginx Proxy Manager (NPM)**. NPM manages port mapping and Cloudflare SSL termination to safely serve applications (`pdf tools`, `compress image`, `link tag manager`).
 * **External Access (Zero Trust Ingress):** Outside traffic is routed via **Cloudflare Zero Trust / Cloudflare Tunnel** straight into the internal Proxy Manager. No open ports (80/443) or public IP addresses are exposed on the Indihome WAN boundary.
 
-### 4. Observability Stack (PLG)
-* **Prometheus:** Collects node-level and container-level metrics for health and resource monitoring.
-* **Loki:** Aggregates centralized logs across virtualized instances.
-* **Grafana:** Provides unified, real-time dashboards for system monitoring and telemetry visualization.
+
 
 ---
 
@@ -67,17 +64,6 @@ The entire virtualized infrastructure is hosted on a low-power Mini PC running t
 * 🛡️ **Zero Open Ports:** External access relies entirely on Cloudflare Tunnels, completely eliminating direct WAN port-forwarding risks.
 * 🔒 **Encrypted DNS (DoH):** Protects LAN traffic from ISP-level DNS hijacking and snooping.
 * ⚡ **Resource Efficiency:** Fully tuned to run complex observability and routing services smoothly on a 4-core AMD SOC.
-* 📊 **Full Observability:** Complete insight into system resource usage, network traffic, and logs via Grafana.
-
-### 📊 Live Monitoring Dashboard (Grafana Snapshot)
-
-You can view an interactive, real-time snapshot of the Proxmox host and system metrics here:
-
-🔗 **[View Live Grafana Dashboard Snapshot](https://snapshots.raintank.io/dashboard/snapshot/GLTEHaNLCUoQgi3AddXDbaM5iU0RKO58)**
-
-* **Prometheus:** Collects node-level metrics (`prometheus-pve-exporter`) and LXC telemetry.
-* **Loki:** Aggregates centralized logs across virtualized instances.
-* **Grafana:** Provides unified dashboards for real-time visualization.
 
 ## 📦 Deployment Methodology
 
