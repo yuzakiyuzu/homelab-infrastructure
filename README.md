@@ -60,8 +60,6 @@ The entire virtualized infrastructure is hosted on a low-power Mini PC running t
 | **Networking & Wi-Fi** | TP-Link AX1500 Gigabit Wi-Fi Router |
 | **DNS Management** | AdGuard Home (Filtering/DoH) + Technitium DNS (Internal/Upstream) |
 | **Ingress & Proxy** | Cloudflare Tunnel (Zero Trust), Nginx Proxy Manager (Reverse Proxy/SSL) |
-| **Observability (PLG)** | Prometheus, Loki, Grafana |
-| **Workstations & OS** | Arch Linux, Debian/Ubuntu LXCs |
 
 ---
 
