@@ -95,4 +95,8 @@ Manages local domain resolution (`*.yuzuchan.my.id`), recursive upstream queries
 
 ---
 
-## 🔄
+## 🔄 CI/CD & GitOps Deployment Showcase
+
+Demonstrates an end-to-end automated GitOps pipeline where **Gitea Actions** updates container image tags and **Argo CD** automatically syncs multi-tier Kubernetes services (`Healthy` & `Synced` state).
+
+![Argo CD GitOps Topology](docs/argocd-gitops.png)
