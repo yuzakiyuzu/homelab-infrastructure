@@ -1,6 +1,6 @@
 # 🚀 Home Lab & Network Infrastructure
 
-A self-hosted home lab infrastructure running on a low-power **Proxmox VE** host (`yuzuchan`). This project demonstrates LXC containerization, dual-layer DNS filtering, zero-trust external access without exposing open WAN ports, and automated GitOps deployment workflows.
+A self-hosted home lab infrastructure running on a low-power **Proxmox VE** host (`yuzuchan`). This project demonstrates LXC containerization, dual-layer DNS filtering, zero-trust external access without exposing open WAN ports, automated GitOps deployment workflows, and Ansible configuration management.
 
 ---
 
@@ -62,6 +62,7 @@ To practice modern deployment pipelines alongside core infrastructure services, 
 | **Ingress & Proxy** | Cloudflare Tunnel (Zero Trust), Nginx Proxy Manager (Reverse Proxy & SSL) |
 | **CI/CD & GitOps** | Gitea, Gitea Actions, Argo CD |
 | **Container Orchestration** | Docker, Kubernetes (K3s) |
+| **Infrastructure as Code** | Ansible (Hosted on Self-Hosted Gitea) |
 
 ---
 
@@ -78,6 +79,14 @@ Services are deployed as **isolated, lightweight LXC (Linux Containers)** on Pro
 * **Resource Efficiency:** Low overhead suitable for compact hardware with limited CPU and RAM
 * **Security Isolation:** Runs services in isolated containers to keep host management clean
 * **Modular Management:** Allows independent backups, snapshots, and resource tuning per container
+
+## ⚙️ Configuration Management (Ansible)
+
+System updates, container runtime setups, and service deployments across lab environments are automated using **Ansible**.
+
+The public Ansible playbooks and modular roles are hosted on my self-hosted **Gitea** instance so visitors can inspect the configuration layout directly without needing an account:
+* 🔗 **Live Repository:** [View Ansible Homelab Playbooks on Self-Hosted Gitea](https://gittea.yuzuchan.my.id/<username>/<nama-repo-ansible>)
+* **Included Stacks:** Modular roles for `Docker`, `K3s`, and self-hosted `gittea` deployments with sanitized `inventory.example.yml` templates.
 
 ---
 
