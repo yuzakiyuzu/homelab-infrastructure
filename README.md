@@ -85,7 +85,7 @@ Services are deployed as **isolated, lightweight LXC (Linux Containers)** on Pro
 System updates, container runtime setups, and service deployments across lab environments are automated using **Ansible**.
 
 The public Ansible playbooks and modular roles are hosted on my self-hosted **Gitea** instance so visitors can inspect the configuration layout directly without needing an account:
-* 🔗 **Live Repository:** [View Ansible Homelab Playbooks on Self-Hosted Gitea](https://gittea.yuzuchan.my.id/<username>/<nama-repo-ansible>)
+* 🔗 **Live Repository:** [View Ansible Homelab Playbooks on Self-Hosted Gitea](https://gittea.yuzuchan.my.id/yuzuchan/ansible-project)
 * **Included Stacks:** Modular roles for `Docker`, `K3s`, and self-hosted `gittea` deployments with sanitized `inventory.example.yml` templates.
 
 ---
